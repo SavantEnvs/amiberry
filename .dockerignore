@@ -1,0 +1,5 @@
+# Commit-image build context: the full repo incl. .git; only mayhem/build.sh's own outputs are dropped.
+mayhem/out/
+mayhem/obj/
+*.o
+.DS_Store

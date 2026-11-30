@@ -1,0 +1,6 @@
+project: savantenvs/amiberry
+target: fuzz-caps-ipf
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_caps_ipf
+    libfuzzer: true
+    timeout: 5

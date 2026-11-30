@@ -1,0 +1,9 @@
+project: savantenvs/amiberry
+target: fuzz-scp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-scp/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_scp
+    libfuzzer: true
+    timeout: 5

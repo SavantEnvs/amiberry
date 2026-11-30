@@ -1,0 +1,9 @@
+project: savantenvs/amiberry
+target: fuzz-rp9-manifest
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-rp9-manifest/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_rp9_manifest
+    libfuzzer: true
+    timeout: 5

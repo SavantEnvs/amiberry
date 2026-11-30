@@ -1,0 +1,9 @@
+project: savantenvs/amiberry
+target: fuzz-zz9000-ts
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-zz9000-ts/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_zz9000_ts
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/amiberry
+target: fuzz-zfile-archive
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-zfile-archive/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_zfile_archive
+    libfuzzer: true
+    timeout: 5

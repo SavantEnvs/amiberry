@@ -1,0 +1,9 @@
+project: savantenvs/amiberry
+target: fuzz-chd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-chd/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_chd
+    libfuzzer: true
+    timeout: 5

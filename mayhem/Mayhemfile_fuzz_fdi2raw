@@ -1,0 +1,9 @@
+project: savantenvs/amiberry
+target: fuzz-fdi2raw
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-fdi2raw/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_fdi2raw
+    libfuzzer: true
+    timeout: 5

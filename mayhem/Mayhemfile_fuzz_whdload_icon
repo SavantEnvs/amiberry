@@ -1,0 +1,9 @@
+project: savantenvs/amiberry
+target: fuzz-whdload-icon
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-whdload-icon/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_whdload_icon
+    libfuzzer: true
+    timeout: 5

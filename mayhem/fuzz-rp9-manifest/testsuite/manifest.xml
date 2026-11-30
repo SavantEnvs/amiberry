@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<rp9 xmlns="http://www.retroplatform.com">
+  <requirements><host>AmigaForever</host><playerversion>10.0.3.0</playerversion></requirements>
+  <application>
+    <description><title>Standards Test</title><systemrom>3.1</systemrom></description>
+    <configuration>
+      <system>a-1200</system><video>PAL</video>
+      <ram type="chip">2097152</ram>
+      <peripheral unit="1">input-joystick</peripheral>
+      <compatibility>turbo-floppy</compatibility>
+      <clip left="112" top="0" width="1280" height="512"/>
+    </configuration>
+    <media>
+      <floppy root="embedded" readonly="true">Disks/Disk 1.adf</floppy>
+      <floppy root="embedded">Disks/Disk 2.adf</floppy>
+      <cd root="deploy">CD/game.cue</cd>
+    </media>
+  </application>
+</rp9>
